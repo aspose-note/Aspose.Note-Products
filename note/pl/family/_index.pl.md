@@ -26,7 +26,7 @@ Natywne interfejsy API Java dla komputerów stacjonarnych, internetowych lub dow
 {{< blocks/products/pf/slr-tab tabTitle="Zasoby edukacyjne" tabId="resources" >}}
 {{< blocks/products/pf/slr-element name="Dokumentacja" href="https://docs.aspose.com/note/" >}}
 {{< blocks/products/pf/slr-element name="Kod źródłowy" href="https://github.com/aspose-note?tab=repositories" >}}
-{{< blocks/products/pf/slr-element name="Referencje API" href="https://apireference.aspose.com/" >}}
+{{< blocks/products/pf/slr-element name="Referencje API" href="https://reference.aspose.com/" >}}
 {{< blocks/products/pf/slr-element name="Filmy instruktażowe" href="https://www.youtube.com/user/asposevideo" >}}
 {{< /blocks/products/pf/slr-tab >}}
 

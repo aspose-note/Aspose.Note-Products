@@ -146,7 +146,7 @@ description: C# VB.NET ASP.NET OneNote könyvtár a Microsoft OneNote fájlok ol
      Windows alkalmazás
     </li>
     <li>
-     Silverlight 3
+     .NET Standard 2.0
     </li>
    </ul>
   </div>
@@ -428,7 +428,7 @@ description: C# VB.NET ASP.NET OneNote könyvtár a Microsoft OneNote fájlok ol
 {{< blocks/products/pf/slr-tab tabTitle="Tanulási források" tabId="resources" >}}
 {{< blocks/products/pf/slr-element name="Dokumentáció" href="https://docs.aspose.com/note/net/" >}}
 {{< blocks/products/pf/slr-element name="Forráskód" href="https://github.com/aspose-note/Aspose.Note-for-.NET" >}}
-{{< blocks/products/pf/slr-element name="API referenciák" href="https://apireference.aspose.com/note/net" >}}
+{{< blocks/products/pf/slr-element name="API referenciák" href="https://reference.aspose.com/note/net" >}}
 {{< blocks/products/pf/slr-element name="Oktatóvideók" href="https://www.youtube.com/user/asposevideo" >}}
 {{< /blocks/products/pf/slr-tab >}}
 

@@ -428,7 +428,7 @@ description: مكتبة C # VB.NET ASP.NET OneNote لقراءة كتابة وت�
 {{< blocks/products/pf/slr-tab tabTitle="مصادر التعلم" tabId="resources" >}}
 {{< blocks/products/pf/slr-element name="توثيق" href="https://docs.aspose.com/note/net/" >}}
 {{< blocks/products/pf/slr-element name="مصدر الرمز" href="https://github.com/aspose-note/Aspose.Note-for-.NET" >}}
-{{< blocks/products/pf/slr-element name="مراجع API" href="https://apireference.aspose.com/note/net" >}}
+{{< blocks/products/pf/slr-element name="مراجع API" href="https://reference.aspose.com/note/net" >}}
 {{< blocks/products/pf/slr-element name="مقاطع فيديو تعليمية" href="https://www.youtube.com/user/asposevideo" >}}
 {{< /blocks/products/pf/slr-tab >}}
 

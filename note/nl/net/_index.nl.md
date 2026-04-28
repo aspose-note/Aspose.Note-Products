@@ -428,7 +428,7 @@ description: C# VB.NET ASP.NET OneNote-bibliotheek om Microsoft OneNote-bestande
 {{< blocks/products/pf/slr-tab tabTitle="Leermiddelen" tabId="resources" >}}
 {{< blocks/products/pf/slr-element name="Documentatie" href="https://docs.aspose.com/note/net/" >}}
 {{< blocks/products/pf/slr-element name="Broncode" href="https://github.com/aspose-note/Aspose.Note-for-.NET" >}}
-{{< blocks/products/pf/slr-element name="API-referenties" href="https://apireference.aspose.com/note/net" >}}
+{{< blocks/products/pf/slr-element name="API-referenties" href="https://reference.aspose.com/note/net" >}}
 {{< blocks/products/pf/slr-element name="Instructievideo's" href="https://www.youtube.com/user/asposevideo" >}}
 {{< /blocks/products/pf/slr-tab >}}
 

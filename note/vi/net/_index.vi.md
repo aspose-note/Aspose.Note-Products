@@ -146,7 +146,7 @@ description: C # VB.NET ASP.NET Thư viện OneNote để đọc ghi và chỉnh
      Ứng dụng Windows
     </li>
     <li>
-     Silverlight 3
+     .NET Standard 2.0
     </li>
    </ul>
   </div>
@@ -428,7 +428,7 @@ description: C # VB.NET ASP.NET Thư viện OneNote để đọc ghi và chỉnh
 {{< blocks/products/pf/slr-tab tabTitle="Tài nguyên học tập" tabId="resources" >}}
 {{< blocks/products/pf/slr-element name="Tài liệu" href="https://docs.aspose.com/note/net/" >}}
 {{< blocks/products/pf/slr-element name="Mã nguồn" href="https://github.com/aspose-note/Aspose.Note-for-.NET" >}}
-{{< blocks/products/pf/slr-element name="Tham chiếu API" href="https://apireference.aspose.com/note/net" >}}
+{{< blocks/products/pf/slr-element name="Tham chiếu API" href="https://reference.aspose.com/note/net" >}}
 {{< blocks/products/pf/slr-element name="Video hướng dẫn" href="https://www.youtube.com/user/asposevideo" >}}
 {{< /blocks/products/pf/slr-tab >}}
 

@@ -408,7 +408,7 @@ description: Okumak ve Microsoft Office OneNote belgelerini PDF BMP JPG GIF ve T
 {{< blocks/products/pf/slr-tab tabTitle="Öğrenme Kaynakları" tabId="resources" >}}
 {{< blocks/products/pf/slr-element name="belgeler" href="https://docs.aspose.com/note/java/" >}}
 {{< blocks/products/pf/slr-element name="Kaynak kodu" href="https://github.com/aspose-note/Aspose.Note-for-Java" >}}
-{{< blocks/products/pf/slr-element name="API Referansları" href="https://apireference.aspose.com/java/note" >}}
+{{< blocks/products/pf/slr-element name="API Referansları" href="https://reference.aspose.com/note/java" >}}
 {{< blocks/products/pf/slr-element name="Eğitim Videoları" href="https://www.youtube.com/user/asposevideo" >}}
 {{< /blocks/products/pf/slr-tab >}}
 

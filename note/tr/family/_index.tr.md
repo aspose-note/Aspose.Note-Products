@@ -26,7 +26,7 @@ Masaüstü, web veya Java SE veya EE'ye dayalı her türlü uygulama için yerel
 {{< blocks/products/pf/slr-tab tabTitle="Öğrenme Kaynakları" tabId="resources" >}}
 {{< blocks/products/pf/slr-element name="belgeler" href="https://docs.aspose.com/note/" >}}
 {{< blocks/products/pf/slr-element name="Kaynak kodu" href="https://github.com/aspose-note?tab=repositories" >}}
-{{< blocks/products/pf/slr-element name="API Referansları" href="https://apireference.aspose.com/" >}}
+{{< blocks/products/pf/slr-element name="API Referansları" href="https://reference.aspose.com/" >}}
 {{< blocks/products/pf/slr-element name="Eğitim Videoları" href="https://www.youtube.com/user/asposevideo" >}}
 {{< /blocks/products/pf/slr-tab >}}
 

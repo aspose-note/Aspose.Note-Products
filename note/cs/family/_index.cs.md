@@ -26,7 +26,7 @@ Nativní Java API pro desktop, web nebo jakýkoli druh aplikace založené na Ja
 {{< blocks/products/pf/slr-tab tabTitle="Výukové zdroje" tabId="resources" >}}
 {{< blocks/products/pf/slr-element name="Dokumentace" href="https://docs.aspose.com/note/" >}}
 {{< blocks/products/pf/slr-element name="Zdrojový kód" href="https://github.com/aspose-note?tab=repositories" >}}
-{{< blocks/products/pf/slr-element name="Reference API" href="https://apireference.aspose.com/" >}}
+{{< blocks/products/pf/slr-element name="Reference API" href="https://reference.aspose.com/" >}}
 {{< blocks/products/pf/slr-element name="Výuková videa" href="https://www.youtube.com/user/asposevideo" >}}
 {{< /blocks/products/pf/slr-tab >}}
 

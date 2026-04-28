@@ -408,7 +408,7 @@ description: مكتبة Java لقراءة وتحويل مستندات Microsoft 
 {{< blocks/products/pf/slr-tab tabTitle="مصادر التعلم" tabId="resources" >}}
 {{< blocks/products/pf/slr-element name="توثيق" href="https://docs.aspose.com/note/java/" >}}
 {{< blocks/products/pf/slr-element name="مصدر الرمز" href="https://github.com/aspose-note/Aspose.Note-for-Java" >}}
-{{< blocks/products/pf/slr-element name="مراجع API" href="https://apireference.aspose.com/java/note" >}}
+{{< blocks/products/pf/slr-element name="مراجع API" href="https://reference.aspose.com/note/java" >}}
 {{< blocks/products/pf/slr-element name="مقاطع فيديو تعليمية" href="https://www.youtube.com/user/asposevideo" >}}
 {{< /blocks/products/pf/slr-tab >}}
 

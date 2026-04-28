@@ -26,7 +26,7 @@ Native Java API's voor desktop, web of elke soort applicatie op basis van Java S
 {{< blocks/products/pf/slr-tab tabTitle="Leermiddelen" tabId="resources" >}}
 {{< blocks/products/pf/slr-element name="Documentatie" href="https://docs.aspose.com/note/" >}}
 {{< blocks/products/pf/slr-element name="Broncode" href="https://github.com/aspose-note?tab=repositories" >}}
-{{< blocks/products/pf/slr-element name="API-referenties" href="https://apireference.aspose.com/" >}}
+{{< blocks/products/pf/slr-element name="API-referenties" href="https://reference.aspose.com/" >}}
 {{< blocks/products/pf/slr-element name="Instructievideo's" href="https://www.youtube.com/user/asposevideo" >}}
 {{< /blocks/products/pf/slr-tab >}}
 

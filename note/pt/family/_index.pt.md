@@ -26,7 +26,7 @@ APIs Java nativas para desktop, web ou qualquer tipo de aplicativo baseado em Ja
 {{< blocks/products/pf/slr-tab tabTitle="Recursos de aprendizagem" tabId="resources" >}}
 {{< blocks/products/pf/slr-element name="Documentação" href="https://docs.aspose.com/note/" >}}
 {{< blocks/products/pf/slr-element name="Código fonte" href="https://github.com/aspose-note?tab=repositories" >}}
-{{< blocks/products/pf/slr-element name="Referências de API" href="https://apireference.aspose.com/" >}}
+{{< blocks/products/pf/slr-element name="Referências de API" href="https://reference.aspose.com/" >}}
 {{< blocks/products/pf/slr-element name="Vídeos tutoriais" href="https://www.youtube.com/user/asposevideo" >}}
 {{< /blocks/products/pf/slr-tab >}}
 
