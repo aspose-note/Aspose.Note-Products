@@ -408,7 +408,7 @@ description: Java-bibliotek för att läsa manipulera och konvertera Microsoft O
 {{< blocks/products/pf/slr-tab tabTitle="Lärresurser" tabId="resources" >}}
 {{< blocks/products/pf/slr-element name="Dokumentation" href="https://docs.aspose.com/note/java/" >}}
 {{< blocks/products/pf/slr-element name="Källkod" href="https://github.com/aspose-note/Aspose.Note-for-Java" >}}
-{{< blocks/products/pf/slr-element name="API-referenser" href="https://apireference.aspose.com/java/note" >}}
+{{< blocks/products/pf/slr-element name="API-referenser" href="https://reference.aspose.com/note/java" >}}
 {{< blocks/products/pf/slr-element name="Handledningsvideor" href="https://www.youtube.com/user/asposevideo" >}}
 {{< /blocks/products/pf/slr-tab >}}
 

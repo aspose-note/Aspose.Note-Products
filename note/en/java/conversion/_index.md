@@ -16,7 +16,7 @@ Whenever there is need to manipulate Microsoft OneNote files within your organiz
 
 {{% blocks/products/pf/feature-page-section  h2="Convert OneNote to Images JPG, PNG, BMP, TIFF" %}}
 
-Using OneNote API, developers can easily convert Microsoft<sup>&reg;</sup> OneNote one / onetoc2 to image formats. Conversion process is, Load the Note files using [Document class](https://apireference.aspose.com/note/java/com.aspose.note/Document). Create ImageSaveOptions object with SaveFormat.Imageformat to be used as parameter within [save method](https://apireference.aspose.com/note/java/com.aspose.note/Document#save-java.lang.String-SaveOptions-). Other than desktop software solutions, it is easy to integrate within webbased applications for browser based **one to image conversion** solutions.
+Using OneNote API, developers can easily convert Microsoft<sup>&reg;</sup> OneNote one / onetoc2 to image formats. Conversion process is, Load the Note files using [Document class](https://reference.aspose.com/note/java/com.aspose.note/Document). Create ImageSaveOptions object with SaveFormat.Imageformat to be used as parameter within [save method](https://reference.aspose.com/note/java/com.aspose.note/Document#save-java.lang.String-SaveOptions-). Other than desktop software solutions, it is easy to integrate within webbased applications for browser based **one to image conversion** solutions.
 
 {{% blocks/products/pf/feature-page-code h3="Java Code for Microsoft OneNote to Image Files Conversion" %}}
 
@@ -29,7 +29,7 @@ Using OneNote API, developers can easily convert Microsoft<sup>&reg;</sup> OneNo
 
 {{% blocks/products/pf/feature-page-section  h2="OneNote to PDF Conversion" %}}
 
-As of images conversion, Process of converting OneNote one and onetoc2 to PDF is almost same. Using [Document class](https://apireference.aspose.com/note/net/aspose.note/document), load OneNote files. After loading the document, call the save method with outout PDF file and [SaveFormat](https://apireference.aspose.com/note/java/com.aspose.note/SaveFormat).Pdf as parameters. Conversion time varies from file to file depending on document size.
+As of images conversion, Process of converting OneNote one and onetoc2 to PDF is almost same. Using [Document class](https://reference.aspose.com/note/net/aspose.note/document), load OneNote files. After loading the document, call the save method with outout PDF file and [SaveFormat](https://reference.aspose.com/note/java/com.aspose.note/SaveFormat).Pdf as parameters. Conversion time varies from file to file depending on document size.
 
 
 {{% blocks/products/pf/feature-page-code h3="Java Code to Convert OneNote to PDF" %}}

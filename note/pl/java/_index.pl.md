@@ -408,7 +408,7 @@ description: Biblioteka Java do odczytu, manipulowania i konwertowania dokument�
 {{< blocks/products/pf/slr-tab tabTitle="Zasoby edukacyjne" tabId="resources" >}}
 {{< blocks/products/pf/slr-element name="Dokumentacja" href="https://docs.aspose.com/note/java/" >}}
 {{< blocks/products/pf/slr-element name="Kod źródłowy" href="https://github.com/aspose-note/Aspose.Note-for-Java" >}}
-{{< blocks/products/pf/slr-element name="Referencje API" href="https://apireference.aspose.com/java/note" >}}
+{{< blocks/products/pf/slr-element name="Referencje API" href="https://reference.aspose.com/note/java" >}}
 {{< blocks/products/pf/slr-element name="Filmy instruktażowe" href="https://www.youtube.com/user/asposevideo" >}}
 {{< /blocks/products/pf/slr-tab >}}
 

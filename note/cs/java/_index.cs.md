@@ -408,7 +408,7 @@ description: Knihovna Java pro čtení, manipulaci a převod dokumentů Microsof
 {{< blocks/products/pf/slr-tab tabTitle="Výukové zdroje" tabId="resources" >}}
 {{< blocks/products/pf/slr-element name="Dokumentace" href="https://docs.aspose.com/note/java/" >}}
 {{< blocks/products/pf/slr-element name="Zdrojový kód" href="https://github.com/aspose-note/Aspose.Note-for-Java" >}}
-{{< blocks/products/pf/slr-element name="Reference API" href="https://apireference.aspose.com/java/note" >}}
+{{< blocks/products/pf/slr-element name="Reference API" href="https://reference.aspose.com/note/java" >}}
 {{< blocks/products/pf/slr-element name="Výuková videa" href="https://www.youtube.com/user/asposevideo" >}}
 {{< /blocks/products/pf/slr-tab >}}
 

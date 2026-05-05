@@ -146,7 +146,7 @@ description: Bibliothèque C# VB.NET ASP.NET OneNote pour lire, écrire et modif
      Application Windows
     </li>
     <li>
-     Silverlight 3
+     .NET Standard 2.0
     </li>
    </ul>
   </div>
@@ -428,7 +428,7 @@ description: Bibliothèque C# VB.NET ASP.NET OneNote pour lire, écrire et modif
 {{< blocks/products/pf/slr-tab tabTitle="Ressources d'apprentissage" tabId="resources" >}}
 {{< blocks/products/pf/slr-element name="Documentation" href="https://docs.aspose.com/note/net/" >}}
 {{< blocks/products/pf/slr-element name="Code source" href="https://github.com/aspose-note/Aspose.Note-for-.NET" >}}
-{{< blocks/products/pf/slr-element name="Références API" href="https://apireference.aspose.com/note/net" >}}
+{{< blocks/products/pf/slr-element name="Références API" href="https://reference.aspose.com/note/net" >}}
 {{< blocks/products/pf/slr-element name="Vidéos didactiques" href="https://www.youtube.com/user/asposevideo" >}}
 {{< /blocks/products/pf/slr-tab >}}
 

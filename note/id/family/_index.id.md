@@ -26,7 +26,7 @@ Native Java API untuk desktop, web, atau segala jenis aplikasi berbasis Java SE 
 {{< blocks/products/pf/slr-tab tabTitle="Sumber Belajar" tabId="resources" >}}
 {{< blocks/products/pf/slr-element name="Dokumentasi" href="https://docs.aspose.com/note/" >}}
 {{< blocks/products/pf/slr-element name="Kode sumber" href="https://github.com/aspose-note?tab=repositories" >}}
-{{< blocks/products/pf/slr-element name="Referensi API" href="https://apireference.aspose.com/" >}}
+{{< blocks/products/pf/slr-element name="Referensi API" href="https://reference.aspose.com/" >}}
 {{< blocks/products/pf/slr-element name="Video Tutorial" href="https://www.youtube.com/user/asposevideo" >}}
 {{< /blocks/products/pf/slr-tab >}}
 

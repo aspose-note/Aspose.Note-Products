@@ -408,7 +408,7 @@ description: Pustaka Java untuk membaca, memanipulasi dan mengonversi dokumen Mi
 {{< blocks/products/pf/slr-tab tabTitle="Sumber Belajar" tabId="resources" >}}
 {{< blocks/products/pf/slr-element name="Dokumentasi" href="https://docs.aspose.com/note/java/" >}}
 {{< blocks/products/pf/slr-element name="Kode sumber" href="https://github.com/aspose-note/Aspose.Note-for-Java" >}}
-{{< blocks/products/pf/slr-element name="Referensi API" href="https://apireference.aspose.com/java/note" >}}
+{{< blocks/products/pf/slr-element name="Referensi API" href="https://reference.aspose.com/note/java" >}}
 {{< blocks/products/pf/slr-element name="Video Tutorial" href="https://www.youtube.com/user/asposevideo" >}}
 {{< /blocks/products/pf/slr-tab >}}
 

@@ -428,7 +428,7 @@ description: Pustaka C# VB.NET ASP.NET OneNote untuk membaca, menulis, dan menge
 {{< blocks/products/pf/slr-tab tabTitle="Sumber Belajar" tabId="resources" >}}
 {{< blocks/products/pf/slr-element name="Dokumentasi" href="https://docs.aspose.com/note/net/" >}}
 {{< blocks/products/pf/slr-element name="Kode sumber" href="https://github.com/aspose-note/Aspose.Note-for-.NET" >}}
-{{< blocks/products/pf/slr-element name="Referensi API" href="https://apireference.aspose.com/note/net" >}}
+{{< blocks/products/pf/slr-element name="Referensi API" href="https://reference.aspose.com/note/net" >}}
 {{< blocks/products/pf/slr-element name="Video Tutorial" href="https://www.youtube.com/user/asposevideo" >}}
 {{< /blocks/products/pf/slr-tab >}}
 

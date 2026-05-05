@@ -26,7 +26,7 @@ Inbyggda Java API:er för skrivbord, webb eller någon form av applikation baser
 {{< blocks/products/pf/slr-tab tabTitle="Lärresurser" tabId="resources" >}}
 {{< blocks/products/pf/slr-element name="Dokumentation" href="https://docs.aspose.com/note/" >}}
 {{< blocks/products/pf/slr-element name="Källkod" href="https://github.com/aspose-note?tab=repositories" >}}
-{{< blocks/products/pf/slr-element name="API-referenser" href="https://apireference.aspose.com/" >}}
+{{< blocks/products/pf/slr-element name="API-referenser" href="https://reference.aspose.com/" >}}
 {{< blocks/products/pf/slr-element name="Handledningsvideor" href="https://www.youtube.com/user/asposevideo" >}}
 {{< /blocks/products/pf/slr-tab >}}
 

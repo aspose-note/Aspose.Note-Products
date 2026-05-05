@@ -146,7 +146,7 @@ description: Biblioteca C# VB.NET ASP.NET OneNote para ler, gravar e editar arqu
      Aplicativo do Windows
     </li>
     <li>
-     Silverlight 3
+     .NET Standard 2.0
     </li>
    </ul>
   </div>
@@ -428,7 +428,7 @@ description: Biblioteca C# VB.NET ASP.NET OneNote para ler, gravar e editar arqu
 {{< blocks/products/pf/slr-tab tabTitle="Recursos de aprendizagem" tabId="resources" >}}
 {{< blocks/products/pf/slr-element name="Documentação" href="https://docs.aspose.com/note/net/" >}}
 {{< blocks/products/pf/slr-element name="Código fonte" href="https://github.com/aspose-note/Aspose.Note-for-.NET" >}}
-{{< blocks/products/pf/slr-element name="Referências de API" href="https://apireference.aspose.com/note/net" >}}
+{{< blocks/products/pf/slr-element name="Referências de API" href="https://reference.aspose.com/note/net" >}}
 {{< blocks/products/pf/slr-element name="Vídeos tutoriais" href="https://www.youtube.com/user/asposevideo" >}}
 {{< /blocks/products/pf/slr-tab >}}
 

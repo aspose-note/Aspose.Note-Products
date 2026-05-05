@@ -428,7 +428,7 @@ description: C# VB.NET ASP.NET OneNote 라이브러리는 .NET Windows 웹 응�
 {{< blocks/products/pf/slr-tab tabTitle="학습 자료" tabId="resources" >}}
 {{< blocks/products/pf/slr-element name="선적 서류 비치" href="https://docs.aspose.com/note/net/" >}}
 {{< blocks/products/pf/slr-element name="소스 코드" href="https://github.com/aspose-note/Aspose.Note-for-.NET" >}}
-{{< blocks/products/pf/slr-element name="API 참조" href="https://apireference.aspose.com/note/net" >}}
+{{< blocks/products/pf/slr-element name="API 참조" href="https://reference.aspose.com/note/net" >}}
 {{< blocks/products/pf/slr-element name="튜토리얼 비디오" href="https://www.youtube.com/user/asposevideo" >}}
 {{< /blocks/products/pf/slr-tab >}}
 

@@ -15,7 +15,7 @@ There is no need of Microsoft OneNote installation within your system while work
 
 {{% blocks/products/pf/feature-page-section  h2="OneNote to PDF Conversion" %}}
 
-API provides [Document class](https://apireference.aspose.com/note/net/aspose.note/document) for loading OneNote files. After loading the document, call the Save method with outout PDF file and [SaveFormat](https://apireference.aspose.com/note/net/aspose.note/saveformat).Pdf as parameters . **One to PDF conversion** process is fast, depends on file size but normally takes few seconds. 
+API provides [Document class](https://reference.aspose.com/note/net/aspose.note/document) for loading OneNote files. After loading the document, call the Save method with outout PDF file and [SaveFormat](https://reference.aspose.com/note/net/aspose.note/saveformat).Pdf as parameters . **One to PDF conversion** process is fast, depends on file size but normally takes few seconds. 
 
 
 {{% blocks/products/pf/feature-page-code h3="C# Code for OneNote to PDF Conversion" %}}
